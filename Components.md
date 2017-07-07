@@ -1,4 +1,4 @@
 The project is separated into 3 main components:
- - comparespace
+ - [comparespace](https://github.com/codyhowell7/HL7Viewer/wiki/comparespace/)
  - menu
  - workspace
