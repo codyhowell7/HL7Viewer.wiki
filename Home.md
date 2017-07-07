@@ -5,5 +5,5 @@ Core Technologies:
  - HL7
  - Redux
  - Typescript
- - Immutable
+ - Immutable JS
  - SASS
