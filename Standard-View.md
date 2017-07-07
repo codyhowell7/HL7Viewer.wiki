@@ -2,6 +2,8 @@ The standard view contains the parse message in an accordion style to easily nav
 
 Clicking on the segment header will open all of the fields associated to that segment, this continues until there are no more levels to display. Once the lowest level of a certain field is reached, the accordion will highlight the value in the message view.
 
+
+## Redux
 The state of each accordion is stored in the state store.
 The store is only populated when the level is available to click on to reduce the amount of data immediately going to the store on parse.
 
