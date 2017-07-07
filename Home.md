@@ -2,6 +2,7 @@ The HL7Viewer is an Angular 2.0+ project designed to make viewing, searching and
 
 Core Technologies:
  - Angular
+ - HL7
  - Redux
  - Typescript
  - SASS
