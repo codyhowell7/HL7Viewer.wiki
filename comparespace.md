@@ -1,7 +1,7 @@
 The comparespace component drives the compare UI of the two messages.
 
 The logic for the compare tool can be found: `src/messageReader/compareMessages/messageCompare.ts`
-The algorithm to compare two messages is as follows:
+The algorithm to compare two messages is roughly as follows:
 
 1. Order messages so the longest is always `message1`.
 2. Create two pointers, one at the beginning of each message.
