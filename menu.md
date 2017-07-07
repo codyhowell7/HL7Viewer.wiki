@@ -1,0 +1,1 @@
+The Menu component controls the navigate between the various parts the site, as well handling adding messages, resetting the session and copying messages.
