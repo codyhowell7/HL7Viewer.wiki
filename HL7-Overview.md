@@ -12,7 +12,7 @@ Format of a HL7 message (note some of the fields have been redacted to maintain 
     PV1|1|O|^^^43^^^^^Liliha||||^^^^|^^^||||||||||**Active**||**Commercial^Something&Smaller^Else**||||||||||||||||||||||||||$2194.89|$9620.62|^0||||
     GT1|REDACTED
     IN1|REDACTED
-    IN2||||||||||||||||||||||||||||||^0.0000|||||||||||||||||||||||||||||||||(808)342-0438|||||||
+    IN2||||||||||||||||||||||||||||||^0.0000|||||||||||||||||||||||||||||||||(123)456-7894|||||||
 
 Messages are separated into several smaller sections of organization.
 At the highest level going down:
